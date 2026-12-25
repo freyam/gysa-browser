@@ -1,0 +1,287 @@
+[
+ {
+  "file": "moss-hug.gif",
+  "kind": "hug",
+  "words": "Moss stays right here with you."
+ },
+ {
+  "file": "moss-nap.gif",
+  "kind": "nap",
+  "words": "Moss says: enough for today."
+ },
+ {
+  "file": "moss-hi.gif",
+  "kind": "hi",
+  "words": "Moss ran all the way to say hi."
+ },
+ {
+  "file": "moss-joy.gif",
+  "kind": "joy",
+  "words": "Moss is so proud of you."
+ },
+ {
+  "file": "moss-glad.gif",
+  "kind": "glad",
+  "words": "Moss likes you a lot."
+ },
+ {
+  "file": "moss-care.gif",
+  "kind": "care",
+  "words": "Moss looks after the small ones."
+ },
+ {
+  "file": "biscuit-hug.gif",
+  "kind": "hug",
+  "words": "Biscuit noticed that you are sad."
+ },
+ {
+  "file": "biscuit-nap.gif",
+  "kind": "nap",
+  "words": "Biscuit says: naps fix things."
+ },
+ {
+  "file": "biscuit-hi.gif",
+  "kind": "hi",
+  "words": "Biscuit brought you a ball."
+ },
+ {
+  "file": "biscuit-joy.gif",
+  "kind": "joy",
+  "words": "Biscuit: best day ever!"
+ },
+ {
+  "file": "biscuit-glad.gif",
+  "kind": "glad",
+  "words": "Biscuit thinks you smell great."
+ },
+ {
+  "file": "biscuit-care.gif",
+  "kind": "care",
+  "words": "Biscuit shares. Even the ball."
+ },
+ {
+  "file": "miso-hug.gif",
+  "kind": "hug",
+  "words": "Miso pretends not to worry."
+ },
+ {
+  "file": "miso-nap.gif",
+  "kind": "nap",
+  "words": "Miso has done nothing all day. Try it."
+ },
+ {
+  "file": "miso-hi.gif",
+  "kind": "hi",
+  "words": "Miso came over. That is rare."
+ },
+ {
+  "file": "miso-joy.gif",
+  "kind": "joy",
+  "words": "Miso approves. Quietly."
+ },
+ {
+  "file": "miso-glad.gif",
+  "kind": "glad",
+  "words": "Miso is purring. Do not tell."
+ },
+ {
+  "file": "miso-care.gif",
+  "kind": "care",
+  "words": "Miso has a soft side."
+ },
+ {
+  "file": "mochi-hug.gif",
+  "kind": "hug",
+  "words": "Mochi has enough fluff for two."
+ },
+ {
+  "file": "mochi-nap.gif",
+  "kind": "nap",
+  "words": "Mochi keeps the lantern on."
+ },
+ {
+  "file": "mochi-hi.gif",
+  "kind": "hi",
+  "words": "Mochi gives you a paw."
+ },
+ {
+  "file": "mochi-joy.gif",
+  "kind": "joy",
+  "words": "Mochi found the good snow!"
+ },
+ {
+  "file": "mochi-glad.gif",
+  "kind": "glad",
+  "words": "Mochi smiles at everybody. You, most."
+ },
+ {
+  "file": "mochi-care.gif",
+  "kind": "care",
+  "words": "Nobody gets cold near Mochi."
+ },
+ {
+  "file": "nori-hug.gif",
+  "kind": "hug",
+  "words": "Nori holds your hand."
+ },
+ {
+  "file": "nori-nap.gif",
+  "kind": "nap",
+  "words": "Nori floats. It works out."
+ },
+ {
+  "file": "nori-hi.gif",
+  "kind": "hi",
+  "words": "Nori tips his hat."
+ },
+ {
+  "file": "nori-joy.gif",
+  "kind": "joy",
+  "words": "Nori juggles, for you."
+ },
+ {
+  "file": "nori-glad.gif",
+  "kind": "glad",
+  "words": "Nori has his shell. Life is good."
+ },
+ {
+  "file": "nori-care.gif",
+  "kind": "care",
+  "words": "Nori never lets go."
+ },
+ {
+  "file": "yuzu-hug.gif",
+  "kind": "hug",
+  "words": "Yuzu swims beside you."
+ },
+ {
+  "file": "yuzu-nap.gif",
+  "kind": "nap",
+  "words": "Yuzu sleeps with half a brain. So can you."
+ },
+ {
+  "file": "yuzu-hi.gif",
+  "kind": "hi",
+  "words": "Yuzu says hi, with a splash."
+ },
+ {
+  "file": "yuzu-joy.gif",
+  "kind": "joy",
+  "words": "Yuzu made you a rainbow."
+ },
+ {
+  "file": "yuzu-glad.gif",
+  "kind": "glad",
+  "words": "Yuzu brought the lifebuoy, just in case."
+ },
+ {
+  "file": "yuzu-care.gif",
+  "kind": "care",
+  "words": "Yuzu leaves nobody behind."
+ },
+ {
+  "file": "mango-hug.gif",
+  "kind": "hug",
+  "words": "Mango will not leave this branch."
+ },
+ {
+  "file": "mango-nap.gif",
+  "kind": "nap",
+  "words": "Mango says: tomorrow is new."
+ },
+ {
+  "file": "mango-hi.gif",
+  "kind": "hi",
+  "words": "Mango repeats: you are nice."
+ },
+ {
+  "file": "mango-joy.gif",
+  "kind": "joy",
+  "words": "Mango opened all the feathers."
+ },
+ {
+  "file": "mango-glad.gif",
+  "kind": "glad",
+  "words": "Mango wrote you a song."
+ },
+ {
+  "file": "mango-care.gif",
+  "kind": "care",
+  "words": "Mango has a wing for that."
+ },
+ {
+  "file": "quinoa-hug.gif",
+  "kind": "hug",
+  "words": "Quinoa hums until it is better."
+ },
+ {
+  "file": "quinoa-nap.gif",
+  "kind": "nap",
+  "words": "Quinoa is already asleep."
+ },
+ {
+  "file": "quinoa-hi.gif",
+  "kind": "hi",
+  "words": "Quinoa came down the mountain."
+ },
+ {
+  "file": "quinoa-joy.gif",
+  "kind": "joy",
+  "words": "Quinoa jumped. Twice!"
+ },
+ {
+  "file": "quinoa-glad.gif",
+  "kind": "glad",
+  "words": "Quinoa wore the good tassels."
+ },
+ {
+  "file": "paprika-hug.gif",
+  "kind": "hug",
+  "words": "Paprika sits down next to you."
+ },
+ {
+  "file": "paprika-nap.gif",
+  "kind": "nap",
+  "words": "Paprika's tail is a pillow."
+ },
+ {
+  "file": "paprika-hi.gif",
+  "kind": "hi",
+  "words": "Paprika hoped it was you."
+ },
+ {
+  "file": "paprika-joy.gif",
+  "kind": "joy",
+  "words": "Paprika does the happy hop."
+ },
+ {
+  "file": "paprika-glad.gif",
+  "kind": "glad",
+  "words": "Paprika knitted that scarf."
+ },
+ {
+  "file": "kuri-hug.gif",
+  "kind": "hug",
+  "words": "Kuri is small, but on your side."
+ },
+ {
+  "file": "kuri-nap.gif",
+  "kind": "nap",
+  "words": "Kuri has a leaf for a roof."
+ },
+ {
+  "file": "kuri-hi.gif",
+  "kind": "hi",
+  "words": "Kuri says hi. Carefully."
+ },
+ {
+  "file": "kuri-joy.gif",
+  "kind": "joy",
+  "words": "Kuri is not prickly today."
+ },
+ {
+  "file": "kuri-glad.gif",
+  "kind": "glad",
+  "words": "Kuri likes your quiet days."
+ }
+]

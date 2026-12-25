@@ -1,23 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/logo32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/logo16.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <link rel="stylesheet" href="popup.css" />
-    <title>GIF Your Sorrows Away</title>
-  </head>
-  <body>
-    <img id="gif" src="../images/banner.gif" />
+<head>
+<meta charset="utf-8">
+<title>GIF Your Sorrows Away</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<canvas id="paper"></canvas>
+<canvas id="stage" width="105" height="150"></canvas>
+<canvas id="cloth" width="105" height="150"></canvas>
 
-    <div id="buttons">
-      <button id="similar">Similar</button>
-      <button id="download">Download</button>
-      <button id="new">New</button>
-    </div>
-    <script src="popup.js"></script>
-  </body>
+<form id="ask" autocomplete="off">
+  <label for="sorrow">What made you sad?</label>
+  <input id="sorrow" maxlength="70" placeholder="write it on a tissue">
+  <canvas id="under"></canvas>
+  <p>or only pull one. Nobody reads it, and it is not saved.</p>
+</form>
+
+<figure id="print" hidden>
+  <img id="gif" alt="">
+  <figcaption id="words" aria-live="polite"></figcaption>
+</figure>
+<p id="written" hidden></p>
+
+<button id="box" type="button" aria-label="Pull a tissue"></button>
+<p id="gone" hidden></p>
+<nav>
+  <button id="save" class="quiet" type="button" disabled>save it</button>
+  <button id="pull" class="blob" type="button">pull one</button>
+  <button id="toss" class="quiet" type="button" disabled>throw it away</button>
+</nav>
+<button id="more" type="button" aria-label="What is in the box" aria-expanded="false" aria-controls="note">?</button>
+
+<section id="note" hidden>
+  <h2>What is in the box?</h2>
+  <p id="count"></p>
+  <p>For a box that never ends, add a free key from <a href="https://partner.klipy.com" target="_blank" rel="noreferrer">KLIPY</a>. Then every second tissue is a GIF from there, and only a word like "sleepy puppy" goes out.</p>
+  <form id="keys" autocomplete="off">
+    <input id="key" type="password" placeholder="your KLIPY key" aria-label="Your KLIPY key">
+    <button class="blob" type="submit">keep it</button>
+  </form>
+  <p id="said" role="status"></p>
+  <button id="close" class="quiet" type="button">back to the box</button>
+</section>
+<script src="crayon.js"></script>
+<script src="popup.js"></script>
+</body>
 </html>
